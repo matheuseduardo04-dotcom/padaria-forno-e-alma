@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Forno & Alma — Padaria artesanal com fermentação natural. Pães, doces e cafés especiais.">
+  <title>Forno & Alma — Padaria Artesanal</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%23C4704B'/><path d='M30 55 Q50 30 70 55 Q50 70 30 55Z' fill='%23F5EDE0'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-grain"></div>
+    <div class="loader-inner">
+      <div class="loader-icon">
+        <svg viewBox="0 0 80 80" fill="none" stroke-width="2">
+          <path class="loader-svg-path" d="M40 10 C40 10 20 25 20 42 C20 55 28 65 40 68 C52 65 60 55 60 42 C60 25 40 10 40 10Z" stroke="#C4704B"/>
+          <path class="loader-svg-path delay" d="M40 25 Q35 35 35 45 M40 25 Q45 35 45 45 M32 38 Q40 42 48 38" stroke="#E8B88A"/>
+        </svg>
+      </div>
+      <div class="loader-text">
+        <span>F</span><span>o</span><span>r</span><span>n</span><span>o</span>
+        <span class="loader-amp">&</span>
+        <span>A</span><span>l</span><span>m</span><span>a</span>
+      </div>
+      <div class="loader-ring">
+        <svg viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="45" stroke="rgba(255,255,255,0.06)" stroke-width="2" fill="none"/>
+          <circle class="loader-ring-progress" cx="50" cy="50" r="45" stroke="#C4704B" stroke-width="2" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <p class="loader-sub">padaria artesanal</p>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header id="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <svg class="logo-svg" viewBox="0 0 32 32" width="28" height="28" fill="none">
+          <path d="M16 4 C16 4 6 13 6 20 C6 26 10 30 16 30 C22 30 26 26 26 20 C26 13 16 4 16 4Z" fill="#C4704B"/>
+          <path d="M16 10 Q13 16 13 22 M16 10 Q19 16 19 22 M11 17 Q16 20 21 17" stroke="#F5EDE0" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-text">Forno <em>&</em> Alma</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav">
+        <ul>
+          <li><a href="index.html" class="active">Início</a></li>
+          <li><a href="#sobre">Nossa História</a></li>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="cardapio.html">Cardápio</a></li>
+          <li><a href="#valores">Valores</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1920&q=80" alt="" loading="eager">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-particles" id="heroParticles"></div>
+    <div class="hero-content reveal">
+      <span class="hero-badge">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15,9 22,9 16,14 18,21 12,17 6,21 8,14 2,9 9,9"/></svg>
+        Desde 2015
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15,9 22,9 16,14 18,21 12,17 6,21 8,14 2,9 9,9"/></svg>
+      </span>
+      <h1>
+        <span class="hero-line"><span>Onde cada pão</span></span>
+        <span class="hero-line"><span>conta uma <em>história</em></span></span>
+      </h1>
+      <p class="hero-desc">Fermentação natural de 24 horas · Ingredientes orgânicos · Feito com amor</p>
+      <div class="hero-ctas">
+        <a href="cardapio.html" class="btn btn-glow">Explorar Cardápio</a>
+        <a href="#sobre" class="btn btn-outline-light">Nossa História</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Role para descobrir</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>Pão de Fermentação Natural · Croissants Artesanais · Cafés Especiais · Confeitaria Autoral · Ingredientes Orgânicos · Feito com Alma · Pão de Fermentação Natural · Croissants Artesanais · Cafés Especiais · Confeitaria Autoral · Ingredientes Orgânicos · Feito com Alma ·&nbsp;</span>
+    </div>
+  </div>
+
+  <main>
+    <!-- ABOUT -->
+    <section id="sobre" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Nossa História</span>
+          <h2 class="section-title">Uma paixão que<br><em>virou tradição</em></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-image reveal reveal-left">
+            <div class="img-wrapper tilt-card">
+              <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=800&q=80" alt="Padeira artesanal trabalhando" loading="lazy">
+              <div class="img-badge">+8 anos de tradição</div>
+            </div>
+          </div>
+          <div class="about-text reveal reveal-right">
+            <h3>Da ciência ao forno</h3>
+            <p>Em 2015, a engenheira de alimentos Clara Mendes deixou o laboratório para seguir uma paixão: a panificação artesanal. Após dois anos estudando fermentação natural na França e Portugal, trouxe ao Brasil um olhar que une ciência e tradição.</p>
+            <p>O que começou como um ateliê no fundo de casa se transformou na Forno & Alma — onde cada massa descansa no seu tempo, o levain é cultivado diariamente e o aroma do pão fresco é a melhor forma de dar boas-vindas.</p>
+            <div class="about-stats">
+              <div class="stat" data-count="8">
+                <span class="stat-number">0</span>
+                <span class="stat-label">Anos de história</span>
+              </div>
+              <div class="stat" data-count="15000">
+                <span class="stat-number">0</span>
+                <span class="stat-label">Pães por mês</span>
+              </div>
+              <div class="stat" data-count="24">
+                <span class="stat-number">0</span>
+                <span class="stat-label">Horas de fermentação</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-grid reverse">
+          <div class="about-image reveal reveal-right">
+            <div class="img-wrapper tilt-card">
+              <img src="https://images.unsplash.com/photo-1598373182133-52452f7691ef?w=800&q=80" alt="Interior aconchegante da padaria" loading="lazy">
+            </div>
+          </div>
+          <div class="about-text reveal reveal-left">
+            <h3>O espaço</h3>
+            <p>Mais que uma padaria: um lugar de encontro, de desacelerar, de sentir. O espaço combina madeira de demolição, iluminação quente e uma cozinha aberta onde o cliente acompanha cada etapa.</p>
+            <p>Nosso compromisso é com a transparência — dos ingredientes ao preparo. Comida de verdade não precisa de rótulos complicados, precisa de tempo, técnica e respeito pela matéria-prima.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS 3D SHOWCASE -->
+    <section id="produtos" class="section section-dark">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag light">Nossos Produtos</span>
+          <h2 class="section-title light">Feitos com tempo<br><em>e dedicação</em></h2>
+        </div>
+
+        <div class="products-showcase">
+          <article class="product-card-3d reveal" style="--delay: 0">
+            <div class="product-card-inner">
+              <div class="product-card-front">
+                <img src="https://images.unsplash.com/photo-1568254183919-78a4f43a2877?w=600&q=80" alt="Pão artesanal sourdough" loading="lazy">
+                <div class="product-card-overlay">
+                  <h3>Pães Artesanais</h3>
+                  <p>Fermentação natural 24h</p>
+                </div>
+              </div>
+              <div class="product-card-back">
+                <svg class="card-back-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C12 2 4 8 4 14c0 4 3 8 8 8s8-4 8-8c0-6-8-12-8-12z"/><path d="M12 7q-2 4-2 8m4-8q2 4 2 8m-6-4q4 2 8 0" stroke-linecap="round"/></svg>
+                <h3>Pães Artesanais</h3>
+                <ul>
+                  <li>Sourdough Clássico</li>
+                  <li>Ciabatta com Ervas</li>
+                  <li>Baguete Francesa</li>
+                  <li>Pão de Campanha</li>
+                  <li>Focaccia Alecrim</li>
+                </ul>
+                <a href="cardapio.html" class="btn btn-small">Ver Cardápio</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card-3d reveal" style="--delay: 1">
+            <div class="product-card-inner">
+              <div class="product-card-front">
+                <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600&q=80" alt="Croissants dourados" loading="lazy">
+                <div class="product-card-overlay">
+                  <h3>Confeitaria</h3>
+                  <p>Receitas autorais</p>
+                </div>
+              </div>
+              <div class="product-card-back">
+                <svg class="card-back-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 18h16M6 18c0-3 1-5 3-6.5S12 8 12 5c0 3 1 5.5 3 6.5S18 15 18 18" stroke-linecap="round"/></svg>
+                <h3>Confeitaria</h3>
+                <ul>
+                  <li>Croissant Clássico</li>
+                  <li>Pain au Chocolat</li>
+                  <li>Tarte de Frutas</li>
+                  <li>Brownie Belga</li>
+                  <li>Cookie Artesanal</li>
+                </ul>
+                <a href="cardapio.html" class="btn btn-small">Ver Cardápio</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card-3d reveal" style="--delay: 2">
+            <div class="product-card-inner">
+              <div class="product-card-front">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80" alt="Café latte art" loading="lazy">
+                <div class="product-card-overlay">
+                  <h3>Cafés Especiais</h3>
+                  <p>Microlotes brasileiros</p>
+                </div>
+              </div>
+              <div class="product-card-back">
+                <svg class="card-back-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 8h1a4 4 0 010 8h-1M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/><path d="M6 1v3M10 1v3M14 1v3"/></svg>
+                <h3>Cafés Especiais</h3>
+                <ul>
+                  <li>Espresso Artesanal</li>
+                  <li>Cappuccino</li>
+                  <li>Cold Brew</li>
+                  <li>V60 Coado</li>
+                  <li>Chai Latte</li>
+                </ul>
+                <a href="cardapio.html" class="btn btn-small">Ver Cardápio</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card-3d reveal" style="--delay: 3">
+            <div class="product-card-inner">
+              <div class="product-card-front">
+                <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=600&q=80" alt="Brunch gourmet" loading="lazy">
+                <div class="product-card-overlay">
+                  <h3>Brunch & Lanches</h3>
+                  <p>Menu especial</p>
+                </div>
+              </div>
+              <div class="product-card-back">
+                <svg class="card-back-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="8" width="18" height="10" rx="2"/><path d="M3 13h18M7 8V6a2 2 0 012-2h6a2 2 0 012 2v2"/></svg>
+                <h3>Brunch & Lanches</h3>
+                <ul>
+                  <li>Tosta de Abacate</li>
+                  <li>Croque Monsieur</li>
+                  <li>Bowl de Açaí</li>
+                  <li>Eggs Benedict</li>
+                  <li>Panini Italiano</li>
+                </ul>
+                <a href="cardapio.html" class="btn btn-small">Ver Cardápio</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARALLAX BANNER -->
+    <section class="parallax-banner" data-speed="0.5">
+      <img src="https://images.unsplash.com/photo-1530610476181-d83430b64dcd?w=1920&q=80" alt="" loading="lazy">
+      <div class="parallax-overlay"></div>
+      <div class="parallax-content reveal">
+        <span class="parallax-tag">Nosso Processo</span>
+        <h2>"O segredo está no tempo.<br>Cada massa descansa <em>24 horas</em><br>antes de chegar ao forno."</h2>
+        <p>— Clara Mendes, Fundadora</p>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Como Fazemos</span>
+          <h2 class="section-title">Do grão ao<br><em>seu prato</em></h2>
+        </div>
+
+        <div class="process-timeline">
+          <div class="process-line"></div>
+          <div class="process-step reveal" style="--delay: 0">
+            <div class="process-icon">
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C12 2 4 8 4 14c0 4 3 8 8 8s8-4 8-8c0-6-8-12-8-12z"/><path d="M12 7q-2 4-2 8m4-8q2 4 2 8" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Seleção</h3>
+            <p>Farinhas orgânicas de produtores locais, selecionadas a dedo para cada receita.</p>
+          </div>
+          <div class="process-step reveal" style="--delay: 1">
+            <div class="process-icon">
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 9a3 3 0 016 0M10 15a2 2 0 014 0" stroke-linecap="round"/><circle cx="8" cy="13" r="1"/><circle cx="16" cy="11" r="1"/></svg>
+            </div>
+            <h3>Fermentação</h3>
+            <p>Nosso levain tem mais de 8 anos. Cada massa fermenta naturalmente por 24 horas.</p>
+          </div>
+          <div class="process-step reveal" style="--delay: 2">
+            <div class="process-icon">
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22c-4 0-7-2-7-5 0-4 3-6 5-10 0 0 1-2 2-2s2 2 2 2c2 4 5 6 5 10 0 3-3 5-7 5z"/><path d="M12 18v-4M10 16l2-2 2 2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Forno</h3>
+            <p>Fornos de pedra a lenha que alcançam 280°C, criando a crosta perfeita.</p>
+          </div>
+          <div class="process-step reveal" style="--delay: 3">
+            <div class="process-icon">
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z"/></svg>
+            </div>
+            <h3>Sua Mesa</h3>
+            <p>Do forno para você em até 2 horas. Frescor e qualidade em cada mordida.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VALUES -->
+    <section id="valores" class="section section-warm">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">O Que Nos Move</span>
+          <h2 class="section-title">Nossos <em>valores</em></h2>
+        </div>
+
+        <div class="values-grid">
+          <div class="value-card glass reveal" style="--delay: 0">
+            <div class="value-icon">
+              <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#C4704B" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+            </div>
+            <h3>Missão</h3>
+            <p>Criar alimentos artesanais que conectem pessoas à experiência genuína de comer bem — com ingredientes honestos, processos transparentes e alma em cada receita.</p>
+          </div>
+          <div class="value-card glass reveal" style="--delay: 1">
+            <div class="value-icon">
+              <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#C4704B" stroke-width="1.5"><path d="M12 2l2 7h7l-5.5 4 2 7L12 16l-5.5 4 2-7L3 9h7z"/></svg>
+            </div>
+            <h3>Valores</h3>
+            <ul>
+              <li><strong>Autenticidade</strong> — ingredientes reais</li>
+              <li><strong>Tempo</strong> — respeitar cada massa</li>
+              <li><strong>Transparência</strong> — cozinha aberta</li>
+              <li><strong>Comunidade</strong> — produtores locais</li>
+              <li><strong>Evolução</strong> — melhorar sempre</li>
+            </ul>
+          </div>
+          <div class="value-card glass reveal" style="--delay: 2">
+            <div class="value-icon">
+              <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#C4704B" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h3>Visão</h3>
+            <p>Ser referência em panificação artesanal no Brasil, provando que é possível crescer sem abrir mão da qualidade, da origem e do propósito.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section section-dark">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag light">Galeria</span>
+          <h2 class="section-title light">Momentos <em>no forno</em></h2>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item reveal" style="--delay: 0">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&q=80" alt="Pães recém-saídos do forno" loading="lazy">
+          </div>
+          <div class="gallery-item gallery-tall reveal" style="--delay: 1">
+            <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600&q=80" alt="Croissant folhado dourado" loading="lazy">
+          </div>
+          <div class="gallery-item reveal" style="--delay: 2">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80" alt="Café latte art" loading="lazy">
+          </div>
+          <div class="gallery-item reveal" style="--delay: 3">
+            <img src="https://images.unsplash.com/photo-1568254183919-78a4f43a2877?w=600&q=80" alt="Pão sourdough artesanal" loading="lazy">
+          </div>
+          <div class="gallery-item gallery-wide reveal" style="--delay: 4">
+            <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=900&q=80" alt="Interior da padaria artesanal" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="cta-bg">
+        <img src="https://images.unsplash.com/photo-1530610476181-d83430b64dcd?w=1920&q=80" alt="" loading="lazy">
+        <div class="cta-overlay"></div>
+      </div>
+      <div class="cta-content reveal">
+        <h2>Venha nos <em>visitar</em></h2>
+        <p>Agende uma visita ao nosso ateliê ou faça seu pedido online.</p>
+        <div class="cta-buttons">
+          <a href="contato.html" class="btn btn-glow">Fale Conosco</a>
+          <a href="cardapio.html" class="btn btn-outline-light">Ver Cardápio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAREER -->
+    <section class="section">
+      <div class="container">
+        <div class="career-banner reveal">
+          <div class="career-text">
+            <span class="section-tag">Carreira</span>
+            <h2>Trabalhe <em>conosco</em></h2>
+            <p>Procuramos pessoas apaixonadas por gastronomia que querem crescer junto com a gente.</p>
+          </div>
+          <a href="contato.html" class="btn btn-primary">Envie seu currículo</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="contato-footer">
+    <div class="footer-wave">
+      <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+        <path d="M0,50 C360,100 720,0 1080,50 C1260,75 1380,60 1440,50 L1440,100 L0,100 Z" fill="currentColor"/>
+      </svg>
+    </div>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <svg class="footer-logo-svg" viewBox="0 0 32 32" width="36" height="36" fill="none">
+            <path d="M16 4 C16 4 6 13 6 20 C6 26 10 30 16 30 C22 30 26 26 26 20 C26 13 16 4 16 4Z" fill="#C4704B"/>
+            <path d="M16 10 Q13 16 13 22 M16 10 Q19 16 19 22 M11 17 Q16 20 21 17" stroke="#F5EDE0" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <p class="footer-logo">Forno <em>&</em> Alma</p>
+          <p class="footer-tagline">Padaria Artesanal — Desde 2015</p>
+        </div>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Unidade Centro</h3>
+          <p>Rua das Acácias, 234<br>Centro — São Paulo, SP</p>
+          <p class="footer-phone">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            (11) 3000-0000
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Unidade Jardins</h3>
+          <p>Av. das Palmeiras, 1870<br>Jardins — São Paulo, SP</p>
+          <p class="footer-phone">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            (11) 3000-0001
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Horário</h3>
+          <p>Seg a Sex: 7h às 20h<br>Sáb e Dom: 8h às 18h</p>
+        </div>
+        <div class="footer-col">
+          <h3>Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="cardapio.html">Cardápio</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram" class="social-link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+          Instagram
+        </a>
+        <a href="#" aria-label="Facebook" class="social-link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          Facebook
+        </a>
+        <a href="#" aria-label="WhatsApp" class="social-link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Forno & Alma. Projeto fictício para fins educacionais.</p>
+        <p>Desenvolvido com
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#C4704B" stroke="none"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          por Matheus
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
